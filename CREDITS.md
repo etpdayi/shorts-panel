@@ -57,6 +57,67 @@ Final Shorts produced from:
   - **License:** CC BY-SA 4.0
   - **Source:** Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Christ_Church,_College_Hall,_Oxford_2010.jpg
 
+### Short 3 (`short_03_hbo_yaniltmadi.mp4`)
+
+- **`dumbledore_office.jpg`**
+  - **Title:** File:Dumbledore's Office - Aug 2013.jpg
+  - **Creator:** Miwii69
+  - **License:** CC BY-SA 4.0
+  - **Source:** Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Dumbledore%27s_Office_-_Aug_2013.jpg
+- **`duke_humfrey_library.jpg`**
+  - **Title:** File:Duke Humfrey's Library Interior 1, Bodleian Library, Oxford, UK - Diliff.jpg
+  - **Creator:** Diliff
+  - **License:** CC BY-SA 3.0
+  - **Source:** Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Duke_Humfrey%27s_Library_Interior_1,_Bodleian_Library,_Oxford,_UK_-_Diliff.jpg
+- **`scribbulus_diagon.jpg`**
+  - **Title:** File:Scribbulus Diagon Alley.jpg
+  - **Creator:** Marek69
+  - **License:** CC BY-SA 4.0
+  - **Source:** Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Scribbulus_Diagon_Alley.jpg
+- **`christ_church_hall.jpg`**
+  - **Title:** File:Christ Church, Oxford, The Grand Staircase.jpg
+  - **Creator:** Jonas Magnus Lystad
+  - **License:** CC0
+  - **Source:** Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Christ_Church,_Oxford,_The_Grand_Staircase.jpg
+
+### Short 4 (`short_04_dudley_ve_cati.mp4`)
+
+- **`godrics_hollow.jpg`**
+  - **Title:** File:GodricsHollow.jpg
+  - **Creator:** Lady Rose MacClare
+  - **License:** CC BY-SA 4.0
+  - **Source:** Wikimedia Commons | https://commons.wikimedia.org/wiki/File:GodricsHollow.jpg
+- **`lacock_cloisters.jpg`**
+  - **Title:** File:Lacock Abbey Cloisters, Wiltshire, UK - Diliff.jpg
+  - **Creator:** Diliff
+  - **License:** CC BY-SA 3.0
+  - **Source:** Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Lacock_Abbey_Cloisters,_Wiltshire,_UK_-_Diliff.jpg
+- **`alnwick_castle.jpg`**
+  - **Title:** File:Alnwick Castle - Northumberland - 140804.jpg
+  - **Creator:** Cnyborg
+  - **License:** CC BY-SA 3.0
+  - **Source:** Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Alnwick_Castle_-_Northumberland_-_140804.jpg
+- **`dumbledore_office.jpg`** (credited above)
+
+### Short 5 (`short_05_efsane_ve_rings_of_power.mp4`)
+
+- **`glenfinnan_viaduct.jpg`**
+  - **Title:** File:Glenfinnan Viaduct - 2022.jpg
+  - **Creator:** Matthieu Riegler
+  - **License:** CC BY 3.0
+  - **Source:** Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Glenfinnan_Viaduct_-_2022.jpg
+- **`hogwarts_express.jpg`**
+  - **Title:** File:5972 Hogwarts Castle at NRM York - DSC07784.JPG
+  - **Creator:** Rept0n1x
+  - **License:** CC BY-SA 3.0
+  - **Source:** Wikimedia Commons | https://commons.wikimedia.org/wiki/File:5972_Hogwarts_Castle_at_NRM_York_-_DSC07784.JPG
+- **`hogwarts_model.jpg`** (credited above)
+- **`one_ring.png`**
+  - **Title:** File:One Ring Blender Render.png
+  - **Creator:** Peter J. Yost
+  - **License:** CC BY-SA 4.0
+  - **Source:** Wikimedia Commons | https://commons.wikimedia.org/wiki/File:One_Ring_Blender_Render.png
+
 ---
 
 ## Sound Effects (`sfx/`)

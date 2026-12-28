@@ -1,0 +1,618 @@
+{
+  "clip_start": 0.08,
+  "clip_end": 46.75,
+  "words": [
+    {
+      "word": "Teşekkür",
+      "start": 0.14,
+      "end": 0.82,
+      "prob": 0.866
+    },
+    {
+      "word": "ediyorum",
+      "start": 0.82,
+      "end": 1.16,
+      "prob": 0.97
+    },
+    {
+      "word": "ya,",
+      "start": 1.16,
+      "end": 1.38,
+      "prob": 0.679
+    },
+    {
+      "word": "HBO",
+      "start": 1.48,
+      "end": 1.76,
+      "prob": 0.466
+    },
+    {
+      "word": "yanıltmadı.",
+      "start": 1.76,
+      "end": 2.32,
+      "prob": 0.898
+    },
+    {
+      "word": "Vallahi",
+      "start": 3.08,
+      "end": 3.36,
+      "prob": 0.511
+    },
+    {
+      "word": "HBO",
+      "start": 3.36,
+      "end": 3.78,
+      "prob": 0.769
+    },
+    {
+      "word": "yanıltmadı,",
+      "start": 3.78,
+      "end": 4.38,
+      "prob": 0.971
+    },
+    {
+      "word": "çok",
+      "start": 4.46,
+      "end": 4.6,
+      "prob": 0.962
+    },
+    {
+      "word": "teşekkür",
+      "start": 4.6,
+      "end": 5.1,
+      "prob": 0.971
+    },
+    {
+      "word": "ediyorum",
+      "start": 5.1,
+      "end": 5.56,
+      "prob": 0.995
+    },
+    {
+      "word": "ya.",
+      "start": 5.56,
+      "end": 5.76,
+      "prob": 0.449
+    },
+    {
+      "word": "Yani",
+      "start": 6.02,
+      "end": 6.02,
+      "prob": 0.808
+    },
+    {
+      "word": "öyle",
+      "start": 6.02,
+      "end": 7.08,
+      "prob": 0.538
+    },
+    {
+      "word": "bir",
+      "start": 7.08,
+      "end": 7.3,
+      "prob": 0.985
+    },
+    {
+      "word": "adaptasyon",
+      "start": 7.3,
+      "end": 8.02,
+      "prob": 0.911
+    },
+    {
+      "word": "yaratmış",
+      "start": 8.02,
+      "end": 8.5,
+      "prob": 0.986
+    },
+    {
+      "word": "ki,",
+      "start": 8.5,
+      "end": 8.7,
+      "prob": 0.92
+    },
+    {
+      "word": "öyle",
+      "start": 8.8,
+      "end": 8.92,
+      "prob": 0.959
+    },
+    {
+      "word": "bir",
+      "start": 8.92,
+      "end": 9.04,
+      "prob": 0.978
+    },
+    {
+      "word": "adaptasyon",
+      "start": 9.04,
+      "end": 9.66,
+      "prob": 0.997
+    },
+    {
+      "word": "sunuyor",
+      "start": 9.66,
+      "end": 9.98,
+      "prob": 0.974
+    },
+    {
+      "word": "ki",
+      "start": 9.98,
+      "end": 10.14,
+      "prob": 0.985
+    },
+    {
+      "word": "bize",
+      "start": 10.14,
+      "end": 10.4,
+      "prob": 0.813
+    },
+    {
+      "word": "kitaplara",
+      "start": 10.4,
+      "end": 11.58,
+      "prob": 0.778
+    },
+    {
+      "word": "sadık,",
+      "start": 11.58,
+      "end": 12.14,
+      "prob": 0.946
+    },
+    {
+      "word": "lakin",
+      "start": 12.58,
+      "end": 13.28,
+      "prob": 0.936
+    },
+    {
+      "word": "kitabı",
+      "start": 13.28,
+      "end": 14.1,
+      "prob": 0.943
+    },
+    {
+      "word": "da",
+      "start": 14.1,
+      "end": 14.22,
+      "prob": 0.966
+    },
+    {
+      "word": "aşmış.",
+      "start": 14.22,
+      "end": 14.6,
+      "prob": 0.948
+    },
+    {
+      "word": "Filmleri",
+      "start": 15.48,
+      "end": 15.96,
+      "prob": 0.896
+    },
+    {
+      "word": "zaten",
+      "start": 15.96,
+      "end": 16.16,
+      "prob": 0.996
+    },
+    {
+      "word": "aşmış",
+      "start": 16.16,
+      "end": 16.64,
+      "prob": 0.974
+    },
+    {
+      "word": "durumda",
+      "start": 16.64,
+      "end": 17.14,
+      "prob": 0.998
+    },
+    {
+      "word": "ki",
+      "start": 17.14,
+      "end": 17.42,
+      "prob": 0.625
+    },
+    {
+      "word": "filmler",
+      "start": 17.42,
+      "end": 17.8,
+      "prob": 0.853
+    },
+    {
+      "word": "konusunda",
+      "start": 17.8,
+      "end": 18.18,
+      "prob": 0.989
+    },
+    {
+      "word": "hep",
+      "start": 18.18,
+      "end": 18.4,
+      "prob": 0.898
+    },
+    {
+      "word": "derim",
+      "start": 18.4,
+      "end": 18.68,
+      "prob": 0.768
+    },
+    {
+      "word": "yani",
+      "start": 18.68,
+      "end": 18.84,
+      "prob": 0.648
+    },
+    {
+      "word": "bütçesel",
+      "start": 18.84,
+      "end": 19.5,
+      "prob": 0.905
+    },
+    {
+      "word": "durum,",
+      "start": 19.5,
+      "end": 19.66,
+      "prob": 0.967
+    },
+    {
+      "word": "film",
+      "start": 19.86,
+      "end": 19.98,
+      "prob": 0.922
+    },
+    {
+      "word": "her",
+      "start": 19.98,
+      "end": 20.16,
+      "prob": 0.951
+    },
+    {
+      "word": "zaman",
+      "start": 20.16,
+      "end": 20.44,
+      "prob": 0.99
+    },
+    {
+      "word": "süresel",
+      "start": 20.44,
+      "end": 20.86,
+      "prob": 0.786
+    },
+    {
+      "word": "anlamda",
+      "start": 20.86,
+      "end": 21.26,
+      "prob": 0.989
+    },
+    {
+      "word": "farklılıklar",
+      "start": 21.26,
+      "end": 21.86,
+      "prob": 0.882
+    },
+    {
+      "word": "sunabilir",
+      "start": 21.86,
+      "end": 22.24,
+      "prob": 0.972
+    },
+    {
+      "word": "vesaire.",
+      "start": 22.24,
+      "end": 22.84,
+      "prob": 0.749
+    },
+    {
+      "word": "Ama",
+      "start": 24.32,
+      "end": 25.08,
+      "prob": 0.959
+    },
+    {
+      "word": "dizi",
+      "start": 25.08,
+      "end": 25.48,
+      "prob": 0.995
+    },
+    {
+      "word": "gerçekten",
+      "start": 25.48,
+      "end": 25.94,
+      "prob": 0.985
+    },
+    {
+      "word": "elindeki",
+      "start": 25.94,
+      "end": 26.64,
+      "prob": 0.99
+    },
+    {
+      "word": "kaynak",
+      "start": 26.64,
+      "end": 27.0,
+      "prob": 0.996
+    },
+    {
+      "word": "materyalleri",
+      "start": 27.0,
+      "end": 27.64,
+      "prob": 0.831
+    },
+    {
+      "word": "çok",
+      "start": 27.64,
+      "end": 27.86,
+      "prob": 0.991
+    },
+    {
+      "word": "iyi",
+      "start": 27.86,
+      "end": 28.04,
+      "prob": 0.999
+    },
+    {
+      "word": "değerlendirmiş.",
+      "start": 28.04,
+      "end": 28.8,
+      "prob": 0.997
+    },
+    {
+      "word": "Yazar",
+      "start": 29.56,
+      "end": 29.98,
+      "prob": 0.355
+    },
+    {
+      "word": "ekibini",
+      "start": 29.98,
+      "end": 30.34,
+      "prob": 0.987
+    },
+    {
+      "word": "ekstra",
+      "start": 30.34,
+      "end": 30.84,
+      "prob": 0.938
+    },
+    {
+      "word": "tebrik",
+      "start": 30.84,
+      "end": 31.16,
+      "prob": 0.981
+    },
+    {
+      "word": "etmek",
+      "start": 31.16,
+      "end": 31.38,
+      "prob": 0.995
+    },
+    {
+      "word": "lazım,",
+      "start": 31.38,
+      "end": 31.76,
+      "prob": 0.993
+    },
+    {
+      "word": "genişlemeleri",
+      "start": 32.1,
+      "end": 32.74,
+      "prob": 0.885
+    },
+    {
+      "word": "çok",
+      "start": 32.74,
+      "end": 32.98,
+      "prob": 0.954
+    },
+    {
+      "word": "tatlı",
+      "start": 32.98,
+      "end": 33.38,
+      "prob": 0.992
+    },
+    {
+      "word": "yapmış.",
+      "start": 33.38,
+      "end": 33.64,
+      "prob": 0.995
+    },
+    {
+      "word": "Bazı",
+      "start": 34.44,
+      "end": 34.72,
+      "prob": 0.986
+    },
+    {
+      "word": "noktalarda",
+      "start": 34.72,
+      "end": 35.22,
+      "prob": 0.938
+    },
+    {
+      "word": "duygulandığım",
+      "start": 35.22,
+      "end": 35.82,
+      "prob": 0.907
+    },
+    {
+      "word": "anlar",
+      "start": 35.82,
+      "end": 36.14,
+      "prob": 0.844
+    },
+    {
+      "word": "vesaire",
+      "start": 36.14,
+      "end": 36.58,
+      "prob": 0.779
+    },
+    {
+      "word": "oldu.",
+      "start": 36.58,
+      "end": 36.82,
+      "prob": 0.972
+    },
+    {
+      "word": "Bazı",
+      "start": 37.6,
+      "end": 37.9,
+      "prob": 0.961
+    },
+    {
+      "word": "ufak",
+      "start": 37.9,
+      "end": 38.16,
+      "prob": 0.977
+    },
+    {
+      "word": "tefek",
+      "start": 38.16,
+      "end": 38.44,
+      "prob": 0.962
+    },
+    {
+      "word": "şeyleri",
+      "start": 38.44,
+      "end": 38.78,
+      "prob": 0.98
+    },
+    {
+      "word": "kaldırmış,",
+      "start": 38.78,
+      "end": 39.32,
+      "prob": 0.992
+    },
+    {
+      "word": "neden",
+      "start": 39.42,
+      "end": 39.5,
+      "prob": 0.91
+    },
+    {
+      "word": "kaldırdığını",
+      "start": 39.5,
+      "end": 40.12,
+      "prob": 0.983
+    },
+    {
+      "word": "anlamadım,",
+      "start": 40.12,
+      "end": 40.56,
+      "prob": 0.989
+    },
+    {
+      "word": "onlara",
+      "start": 40.8,
+      "end": 41.06,
+      "prob": 0.959
+    },
+    {
+      "word": "da",
+      "start": 41.06,
+      "end": 41.14,
+      "prob": 0.975
+    },
+    {
+      "word": "değiniriz",
+      "start": 41.14,
+      "end": 41.6,
+      "prob": 0.832
+    },
+    {
+      "word": "elbette.",
+      "start": 41.6,
+      "end": 42.02,
+      "prob": 0.954
+    },
+    {
+      "word": "Ama",
+      "start": 42.64,
+      "end": 42.72,
+      "prob": 0.906
+    },
+    {
+      "word": "gün",
+      "start": 42.72,
+      "end": 42.98,
+      "prob": 0.989
+    },
+    {
+      "word": "sonunda",
+      "start": 42.98,
+      "end": 43.4,
+      "prob": 0.979
+    },
+    {
+      "word": "dediğim",
+      "start": 43.4,
+      "end": 43.78,
+      "prob": 0.948
+    },
+    {
+      "word": "gibi,",
+      "start": 43.78,
+      "end": 43.94,
+      "prob": 0.999
+    },
+    {
+      "word": "elimizde",
+      "start": 44.04,
+      "end": 44.44,
+      "prob": 0.941
+    },
+    {
+      "word": "gerçekten",
+      "start": 44.44,
+      "end": 44.88,
+      "prob": 0.99
+    },
+    {
+      "word": "iyi",
+      "start": 44.88,
+      "end": 45.66,
+      "prob": 0.979
+    },
+    {
+      "word": "bir",
+      "start": 45.66,
+      "end": 45.82,
+      "prob": 0.997
+    },
+    {
+      "word": "yapım",
+      "start": 45.82,
+      "end": 46.06,
+      "prob": 0.99
+    },
+    {
+      "word": "var",
+      "start": 46.06,
+      "end": 46.2,
+      "prob": 0.997
+    },
+    {
+      "word": "arkadaşlar.",
+      "start": 46.2,
+      "end": 46.5,
+      "prob": 0.958
+    },
+    {
+      "word": "Yani",
+      "start": 46.8,
+      "end": 46.82,
+      "prob": 0.869
+    },
+    {
+      "word": "evet,",
+      "start": 46.82,
+      "end": 47.1,
+      "prob": 0.636
+    },
+    {
+      "word": "dans...",
+      "start": 47.3,
+      "end": 47.46,
+      "prob": 0.532
+    }
+  ]
+}

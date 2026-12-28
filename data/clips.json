@@ -47,6 +47,75 @@
         { "title": "Büyük Salon Ölçeği", "sub": "Filmlerdeki yemek sahnesi seti", "img": "./assets/hogwarts_great_hall.jpg", "start": 46.80, "end": 51.60 },
         { "title": "İlham Kaynağı: Oxford", "sub": "Christ Church College mimarisi", "img": "./assets/oxford_great_hall.jpg", "start": 52.20, "end": 56.60 }
       ]
+    },
+    {
+      "id": "hp-s1e1-hbo",
+      "series": "Harry Potter · 1. Sezon",
+      "title": "HBO Yanıltmadı: Kitabı da Aşmış",
+      "subtitle": "01:15–02:01 · İlk izlenim ve adaptasyon",
+      "sourceTitle": "Alican Tunç — Felsefe Taşı 1. Sezon 1. ve 2. Bölüm İncelemesi",
+      "sourceUrl": "https://www.youtube.com/watch?v=sQRk4oikZJE&t=75s",
+      "addedDate": "2026-12-29",
+      "src": "./videos/short_03_hbo_yaniltmadi.mp4",
+      "filename": "short_03_hbo_yaniltmadi.mp4",
+      "wordsJson": "./subs/short_03_words.json",
+      "duration": "0:47",
+      "resolution": "1080×1920 · 30 fps",
+      "lufs": "-13.5 LUFS",
+      "size": "17.6 MB",
+      "cards": [
+        { "title": "Başlık Kartı", "sub": "HBO Yanıltmadı: Kitabı da Aşmış", "img": "./assets/s3_hook.png", "start": 0.15, "end": 3.65 },
+        { "title": "HBO Uyarlaması", "sub": "Dumbledore’un Ofisi seti, WB Studio Tour", "img": "./assets/dumbledore_office.jpg", "start": 3.60, "end": 8.20 },
+        { "title": "Kitaplara Sadakat", "sub": "Duke Humfrey’s Library, Oxford", "img": "./assets/duke_humfrey_library.jpg", "start": 10.20, "end": 15.00 },
+        { "title": "Büyü Dünyası Detayları", "sub": "Diagon Yolu vitrin tasarımı", "img": "./assets/scribbulus_diagon.jpg", "start": 26.00, "end": 30.20 },
+        { "title": "Genişletilen Sahneler", "sub": "Christ Church College, Oxford", "img": "./assets/christ_church_hall.jpg", "start": 30.80, "end": 35.40 }
+      ]
+    },
+    {
+      "id": "hp-s1e1-dudley",
+      "series": "Harry Potter · 1. Sezon",
+      "title": "Dudley’nin Çetesi ve Çatı Sahnesi",
+      "subtitle": "04:20–05:11 · Kitaptan gelen ekstra detay",
+      "sourceTitle": "Alican Tunç — Felsefe Taşı 1. Sezon 1. ve 2. Bölüm İncelemesi",
+      "sourceUrl": "https://www.youtube.com/watch?v=sQRk4oikZJE&t=260s",
+      "addedDate": "2026-12-29",
+      "src": "./videos/short_04_dudley_ve_cati.mp4",
+      "filename": "short_04_dudley_ve_cati.mp4",
+      "wordsJson": "./subs/short_04_words.json",
+      "duration": "0:51",
+      "resolution": "1080×1920 · 30 fps",
+      "lufs": "-13.4 LUFS",
+      "size": "21.8 MB",
+      "cards": [
+        { "title": "Başlık Kartı", "sub": "Dudley’nin Çetesi ve Çatı Sahnesi", "img": "./assets/s4_hook.png", "start": 0.15, "end": 3.65 },
+        { "title": "Kitaptan Gelen Detay", "sub": "Godric’s Hollow seti, WB Studio Tour", "img": "./assets/godrics_hollow.jpg", "start": 4.00, "end": 9.20 },
+        { "title": "Ekstra Kovalamaca", "sub": "Lacock Abbey koridorları, İngiltere", "img": "./assets/lacock_cloisters.jpg", "start": 20.10, "end": 24.80 },
+        { "title": "Çatıya Işınlanma", "sub": "Alnwick Castle, İngiltere", "img": "./assets/alnwick_castle.jpg", "start": 25.10, "end": 30.20 },
+        { "title": "Büyünün İlk İzleri", "sub": "Harry’nin kendiliğinden büyü anları", "img": "./assets/dumbledore_office.jpg", "start": 43.00, "end": 48.20 }
+      ]
+    },
+    {
+      "id": "hp-s1e1-efsane",
+      "series": "Harry Potter · 1. Sezon",
+      "title": "Harry Potter Efsanesi ve Rings of Power",
+      "subtitle": "08:05–08:52 · Tren sahnesi ve dizi kıyası",
+      "sourceTitle": "Alican Tunç — Felsefe Taşı 1. Sezon 1. ve 2. Bölüm İncelemesi",
+      "sourceUrl": "https://www.youtube.com/watch?v=sQRk4oikZJE&t=485s",
+      "addedDate": "2026-12-29",
+      "src": "./videos/short_05_efsane_ve_rings_of_power.mp4",
+      "filename": "short_05_efsane_ve_rings_of_power.mp4",
+      "wordsJson": "./subs/short_05_words.json",
+      "duration": "0:47",
+      "resolution": "1080×1920 · 30 fps",
+      "lufs": "-13.1 LUFS",
+      "size": "20.3 MB",
+      "cards": [
+        { "title": "Başlık Kartı", "sub": "Harry Potter Efsanesi ve Rings of Power", "img": "./assets/s5_hook.png", "start": 0.15, "end": 3.65 },
+        { "title": "Hogwarts Ekspresi", "sub": "Glenfinnan Viyadüğü, İskoçya", "img": "./assets/glenfinnan_viaduct.jpg", "start": 3.60, "end": 8.60 },
+        { "title": "Yaşayan Efsane", "sub": "5972 Hogwarts Castle lokomotifi", "img": "./assets/hogwarts_express.jpg", "start": 10.60, "end": 15.60 },
+        { "title": "Voldemort’u Yenen Çocuk", "sub": "Warner Bros. Studio Tour London", "img": "./assets/hogwarts_model.jpg", "start": 19.40, "end": 24.60 },
+        { "title": "Rings of Power Kıyası", "sub": "İki büyük fantastik dizi uyarlaması", "img": "./assets/one_ring.png", "start": 39.40, "end": 44.80 }
+      ]
     }
   ],
   "sfx": [

@@ -1,0 +1,617 @@
+{
+  "clip_start": 0.65,
+  "clip_end": 52.1,
+  "words": [
+    {
+      "word": "Ekstra",
+      "start": 0.78,
+      "end": 1.54,
+      "prob": 0.484
+    },
+    {
+      "word": "sahneler",
+      "start": 1.54,
+      "end": 1.98,
+      "prob": 0.535
+    },
+    {
+      "word": "neler",
+      "start": 1.98,
+      "end": 2.32,
+      "prob": 0.933
+    },
+    {
+      "word": "denilebilir?",
+      "start": 2.32,
+      "end": 2.82,
+      "prob": 0.88
+    },
+    {
+      "word": "Mesela,",
+      "start": 3.44,
+      "end": 4.2,
+      "prob": 0.833
+    },
+    {
+      "word": "kitapta",
+      "start": 4.56,
+      "end": 5.42,
+      "prob": 0.751
+    },
+    {
+      "word": "bize,",
+      "start": 5.42,
+      "end": 5.64,
+      "prob": 0.928
+    },
+    {
+      "word": "Harry’nin",
+      "start": 6.38,
+      "end": 7.28
+    },
+    {
+      "word": "Dudley",
+      "start": 7.28,
+      "end": 9.28,
+      "prob": 0.603
+    },
+    {
+      "word": "ve",
+      "start": 9.28,
+      "end": 9.62,
+      "prob": 0.913
+    },
+    {
+      "word": "arkadaşları",
+      "start": 9.62,
+      "end": 10.38,
+      "prob": 0.681
+    },
+    {
+      "word": "tarafından",
+      "start": 10.38,
+      "end": 10.9,
+      "prob": 0.99
+    },
+    {
+      "word": "zorbalandığının",
+      "start": 10.9,
+      "end": 11.78,
+      "prob": 0.885
+    },
+    {
+      "word": "bilgisi",
+      "start": 11.78,
+      "end": 12.24,
+      "prob": 0.981
+    },
+    {
+      "word": "geçer",
+      "start": 12.24,
+      "end": 12.62,
+      "prob": 0.993
+    },
+    {
+      "word": "ama",
+      "start": 12.62,
+      "end": 12.82,
+      "prob": 0.873
+    },
+    {
+      "word": "filmlerde",
+      "start": 12.82,
+      "end": 13.8,
+      "prob": 0.77
+    },
+    {
+      "word": "bundan",
+      "start": 13.8,
+      "end": 14.16,
+      "prob": 0.967
+    },
+    {
+      "word": "bahsetmez,",
+      "start": 14.16,
+      "end": 14.74,
+      "prob": 0.985
+    },
+    {
+      "word": "kitapta",
+      "start": 14.86,
+      "end": 15.24,
+      "prob": 0.931
+    },
+    {
+      "word": "da",
+      "start": 15.24,
+      "end": 15.32,
+      "prob": 0.847
+    },
+    {
+      "word": "çok",
+      "start": 15.32,
+      "end": 15.5,
+      "prob": 0.968
+    },
+    {
+      "word": "az",
+      "start": 15.5,
+      "end": 15.68,
+      "prob": 0.977
+    },
+    {
+      "word": "bahseder",
+      "start": 15.68,
+      "end": 16.1,
+      "prob": 0.944
+    },
+    {
+      "word": "bundan.",
+      "start": 16.1,
+      "end": 16.7,
+      "prob": 0.832
+    },
+    {
+      "word": "Ama",
+      "start": 16.96,
+      "end": 17.16,
+      "prob": 0.832
+    },
+    {
+      "word": "biz",
+      "start": 17.16,
+      "end": 17.36,
+      "prob": 0.964
+    },
+    {
+      "word": "filmin",
+      "start": 17.36,
+      "end": 17.76,
+      "prob": 0.964
+    },
+    {
+      "word": "içinde,",
+      "start": 17.76,
+      "end": 18.0,
+      "prob": 0.865
+    },
+    {
+      "word": "daha",
+      "start": 18.5,
+      "end": 18.7,
+      "prob": 0.507
+    },
+    {
+      "word": "doğrusu",
+      "start": 18.7,
+      "end": 19.0,
+      "prob": 0.995
+    },
+    {
+      "word": "dizinin",
+      "start": 19.0,
+      "end": 19.34,
+      "prob": 0.988
+    },
+    {
+      "word": "içinde,",
+      "start": 19.34,
+      "end": 19.82,
+      "prob": 0.956
+    },
+    {
+      "word": "Harry’nin",
+      "start": 20.4,
+      "end": 20.72
+    },
+    {
+      "word": "direkt",
+      "start": 20.72,
+      "end": 21.02,
+      "prob": 0.689
+    },
+    {
+      "word": "Dudley",
+      "start": 21.02,
+      "end": 22.08,
+      "prob": 0.92
+    },
+    {
+      "word": "ve",
+      "start": 22.08,
+      "end": 22.2,
+      "prob": 0.972
+    },
+    {
+      "word": "çetesi",
+      "start": 22.2,
+      "end": 22.58,
+      "prob": 0.577
+    },
+    {
+      "word": "tarafından",
+      "start": 22.58,
+      "end": 23.06,
+      "prob": 0.988
+    },
+    {
+      "word": "kovalanma,",
+      "start": 23.06,
+      "end": 24.0,
+      "prob": 0.793
+    },
+    {
+      "word": "zorbalanma",
+      "start": 24.08,
+      "end": 24.62,
+      "prob": 0.99
+    },
+    {
+      "word": "sahnesi",
+      "start": 24.62,
+      "end": 25.04,
+      "prob": 0.593
+    },
+    {
+      "word": "ve",
+      "start": 25.04,
+      "end": 25.12,
+      "prob": 0.915
+    },
+    {
+      "word": "peşi",
+      "start": 25.12,
+      "end": 25.48,
+      "prob": 0.97
+    },
+    {
+      "word": "sıra",
+      "start": 25.48,
+      "end": 25.7,
+      "prob": 0.966
+    },
+    {
+      "word": "çatıya",
+      "start": 25.7,
+      "end": 26.22,
+      "prob": 0.951
+    },
+    {
+      "word": "bir",
+      "start": 26.22,
+      "end": 26.34,
+      "prob": 0.98
+    },
+    {
+      "word": "anda",
+      "start": 26.34,
+      "end": 26.6,
+      "prob": 0.961
+    },
+    {
+      "word": "Harry’nin",
+      "start": 26.6,
+      "end": 27.36
+    },
+    {
+      "word": "büyü vasıtasıyla",
+      "start": 27.36,
+      "end": 28.34
+    },
+    {
+      "word": "ışınlanma",
+      "start": 28.34,
+      "end": 28.86,
+      "prob": 0.855
+    },
+    {
+      "word": "sahnesini",
+      "start": 28.86,
+      "end": 29.32,
+      "prob": 0.921
+    },
+    {
+      "word": "görmek",
+      "start": 29.32,
+      "end": 29.7,
+      "prob": 0.96
+    },
+    {
+      "word": "falan",
+      "start": 29.7,
+      "end": 29.92,
+      "prob": 0.858
+    },
+    {
+      "word": "açıkçası",
+      "start": 29.92,
+      "end": 30.46,
+      "prob": 0.985
+    },
+    {
+      "word": "beni",
+      "start": 30.46,
+      "end": 31.3,
+      "prob": 0.837
+    },
+    {
+      "word": "çok",
+      "start": 31.3,
+      "end": 32.06,
+      "prob": 0.955
+    },
+    {
+      "word": "şey",
+      "start": 32.06,
+      "end": 32.24,
+      "prob": 0.987
+    },
+    {
+      "word": "yaptı.",
+      "start": 32.24,
+      "end": 32.7,
+      "prob": 0.996
+    },
+    {
+      "word": "Mutlu",
+      "start": 33.26,
+      "end": 33.64,
+      "prob": 0.937
+    },
+    {
+      "word": "etti",
+      "start": 33.64,
+      "end": 33.8,
+      "prob": 0.943
+    },
+    {
+      "word": "yani,",
+      "start": 33.8,
+      "end": 34.04,
+      "prob": 0.836
+    },
+    {
+      "word": "çok",
+      "start": 34.18,
+      "end": 34.26,
+      "prob": 0.982
+    },
+    {
+      "word": "hoşuma",
+      "start": 34.26,
+      "end": 34.64,
+      "prob": 0.995
+    },
+    {
+      "word": "gitti",
+      "start": 34.64,
+      "end": 34.84,
+      "prob": 0.995
+    },
+    {
+      "word": "arkadaşlar.",
+      "start": 34.84,
+      "end": 35.22,
+      "prob": 0.979
+    },
+    {
+      "word": "Çok",
+      "start": 35.64,
+      "end": 35.76,
+      "prob": 0.981
+    },
+    {
+      "word": "güzel",
+      "start": 35.76,
+      "end": 36.06,
+      "prob": 0.999
+    },
+    {
+      "word": "ya.",
+      "start": 36.06,
+      "end": 36.38,
+      "prob": 0.758
+    },
+    {
+      "word": "Yani",
+      "start": 37.28,
+      "end": 37.4,
+      "prob": 0.916
+    },
+    {
+      "word": "bu",
+      "start": 37.4,
+      "end": 37.6,
+      "prob": 0.975
+    },
+    {
+      "word": "tarz",
+      "start": 37.6,
+      "end": 37.8,
+      "prob": 0.979
+    },
+    {
+      "word": "detayları",
+      "start": 37.8,
+      "end": 38.26,
+      "prob": 0.989
+    },
+    {
+      "word": "görmek",
+      "start": 38.26,
+      "end": 38.64,
+      "prob": 0.998
+    },
+    {
+      "word": "gerçekten",
+      "start": 38.64,
+      "end": 38.98,
+      "prob": 0.982
+    },
+    {
+      "word": "çok",
+      "start": 38.98,
+      "end": 39.36,
+      "prob": 0.996
+    },
+    {
+      "word": "hoşuma",
+      "start": 39.36,
+      "end": 39.72,
+      "prob": 0.999
+    },
+    {
+      "word": "gitti.",
+      "start": 39.72,
+      "end": 39.96,
+      "prob": 0.997
+    },
+    {
+      "word": "Çok",
+      "start": 40.7,
+      "end": 40.88,
+      "prob": 0.992
+    },
+    {
+      "word": "başarılı",
+      "start": 40.88,
+      "end": 41.36,
+      "prob": 0.991
+    },
+    {
+      "word": "buldum.",
+      "start": 41.36,
+      "end": 41.78,
+      "prob": 0.997
+    },
+    {
+      "word": "Ya",
+      "start": 43.04,
+      "end": 43.14,
+      "prob": 0.453
+    },
+    {
+      "word": "bir",
+      "start": 43.14,
+      "end": 43.3,
+      "prob": 0.988
+    },
+    {
+      "word": "yandan",
+      "start": 43.3,
+      "end": 43.54,
+      "prob": 0.759
+    },
+    {
+      "word": "işte",
+      "start": 43.54,
+      "end": 43.74,
+      "prob": 0.731
+    },
+    {
+      "word": "Petunya'nın,",
+      "start": 43.74,
+      "end": 44.42
+    },
+    {
+      "word": "Harry’nin",
+      "start": 44.56,
+      "end": 44.8
+    },
+    {
+      "word": "saçlarını",
+      "start": 44.8,
+      "end": 45.3,
+      "prob": 0.988
+    },
+    {
+      "word": "kesme",
+      "start": 45.3,
+      "end": 45.74,
+      "prob": 0.986
+    },
+    {
+      "word": "sahnesi,",
+      "start": 45.74,
+      "end": 46.22,
+      "prob": 0.96
+    },
+    {
+      "word": "Harry’nin",
+      "start": 46.3,
+      "end": 46.56
+    },
+    {
+      "word": "ertesi",
+      "start": 46.56,
+      "end": 46.86,
+      "prob": 0.84
+    },
+    {
+      "word": "sabah",
+      "start": 46.86,
+      "end": 47.16,
+      "prob": 0.965
+    },
+    {
+      "word": "saçlarının",
+      "start": 47.16,
+      "end": 47.66,
+      "prob": 0.776
+    },
+    {
+      "word": "uzaması,",
+      "start": 47.66,
+      "end": 48.1,
+      "prob": 0.877
+    },
+    {
+      "word": "böyle",
+      "start": 48.5,
+      "end": 49.26,
+      "prob": 0.604
+    },
+    {
+      "word": "içindeki",
+      "start": 49.26,
+      "end": 50.42,
+      "prob": 0.961
+    },
+    {
+      "word": "büyücülüğün",
+      "start": 50.42,
+      "end": 51.04,
+      "prob": 0.949
+    },
+    {
+      "word": "ortaya",
+      "start": 51.04,
+      "end": 51.34,
+      "prob": 0.988
+    },
+    {
+      "word": "çıkma",
+      "start": 51.34,
+      "end": 51.64,
+      "prob": 0.997
+    },
+    {
+      "word": "sahneleri.",
+      "start": 51.64,
+      "end": 52.12,
+      "prob": 0.731
+    },
+    {
+      "word": "Ya",
+      "start": 52.12,
+      "end": 52.8,
+      "prob": 0.631
+    },
+    {
+      "word": "bilemiyorum.",
+      "start": 52.8,
+      "end": 53.28,
+      "prob": 0.852
+    }
+  ]
+}
