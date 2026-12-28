@@ -1,0 +1,58 @@
+{
+  "title": "Shorts İzleme Paneli",
+  "clips": [
+    {
+      "id": "hp-s1e1-telefon",
+      "series": "Harry Potter · 1. Sezon",
+      "title": "En Duygusal Ekstra Sahne",
+      "subtitle": "05:17–05:55 · Telefon kulübesi sahnesi",
+      "sourceTitle": "Alican Tunç — Felsefe Taşı 1. Sezon 1. ve 2. Bölüm İncelemesi",
+      "sourceUrl": "https://www.youtube.com/watch?v=sQRk4oikZJE&t=317s",
+      "addedDate": "2026-12-29",
+      "src": "./videos/short_01_telefon_kulubesi.mp4",
+      "filename": "short_01_telefon_kulubesi.mp4",
+      "wordsJson": "./subs/short_01_words.json",
+      "duration": "0:38",
+      "resolution": "1080×1920 · 30 fps",
+      "lufs": "-13.7 LUFS",
+      "size": "15.4 MB",
+      "cards": [
+        { "title": "Başlık Kartı", "sub": "En Duygusal Ekstra Sahne", "img": "./assets/s1_hook.png", "start": 0.15, "end": 3.65 },
+        { "title": "Yerde Bulunan Bozukluk", "sub": "Hayvanat bahçesi sonrası gece", "img": "./assets/bg_coin_wet.jpg", "start": 4.80, "end": 9.40 },
+        { "title": "Yağmur Altında Kulübe", "sub": "Londra, kırmızı telefon kulübesi", "img": "./assets/phone_booth.jpg", "start": 10.80, "end": 15.20 },
+        { "title": "Potter Soyadını Aramak", "sub": "“James ve Lily’yi tanıyor musunuz?”", "img": "./assets/phone_book_vintage.jpg", "start": 17.60, "end": 22.80 },
+        { "title": "Karaktere Derinlik", "sub": "Warner Bros. Studio Tour London", "img": "./assets/hogwarts_model.jpg", "start": 29.20, "end": 33.80 }
+      ]
+    },
+    {
+      "id": "hp-s1e1-goblinler",
+      "series": "Harry Potter · 1. Sezon",
+      "title": "Goblin Tasarımı ve Büyük Salon",
+      "subtitle": "06:46–07:44 · Gringotts eleştirisi",
+      "sourceTitle": "Alican Tunç — Felsefe Taşı 1. Sezon 1. ve 2. Bölüm İncelemesi",
+      "sourceUrl": "https://www.youtube.com/watch?v=sQRk4oikZJE&t=422s",
+      "addedDate": "2026-12-29",
+      "src": "./videos/short_02_goblinler_ve_buyuk_salon.mp4",
+      "filename": "short_02_goblinler_ve_buyuk_salon.mp4",
+      "wordsJson": "./subs/short_02_words.json",
+      "duration": "0:58",
+      "resolution": "1080×1920 · 30 fps",
+      "lufs": "-13.1 LUFS",
+      "size": "23.7 MB",
+      "cards": [
+        { "title": "Başlık Kartı", "sub": "Goblin Tasarımı ve Büyük Salon", "img": "./assets/s2_hook.png", "start": 0.15, "end": 3.65 },
+        { "title": "Gringotts Büyücü Bankası", "sub": "Dizide göze batan ilk detay", "img": "./assets/gringotts_facade.jpg", "start": 7.60, "end": 12.60 },
+        { "title": "Sivri Kulak Tartışması", "sub": "Gerçekçi makyaj ve fantastik tasarım", "img": "./assets/gringotts_animatronic.jpg", "start": 17.50, "end": 22.60 },
+        { "title": "Filmlerdeki Goblin Stili", "sub": "Warner Bros. Studio Tour London", "img": "./assets/gringotts_goblin.jpg", "start": 25.00, "end": 30.50 },
+        { "title": "Büyük Salon Ölçeği", "sub": "Filmlerdeki yemek sahnesi seti", "img": "./assets/hogwarts_great_hall.jpg", "start": 46.80, "end": 51.60 },
+        { "title": "İlham Kaynağı: Oxford", "sub": "Christ Church College mimarisi", "img": "./assets/oxford_great_hall.jpg", "start": 52.20, "end": 56.60 }
+      ]
+    }
+  ],
+  "sfx": [
+    { "file": "./sfx/title_hit.wav", "name": "Başlık vuruşu", "meta": "title/bag · 0.50 sn · -19.1 LUFS" },
+    { "file": "./sfx/card_pop.wav", "name": "Kart açılışı", "meta": "thump/door · 0.20 sn · -23.0 LUFS" },
+    { "file": "./sfx/whoosh.wav", "name": "Geçiş sesi", "meta": "whoosh/sweep · 0.42 sn · -14.6 LUFS" },
+    { "file": "./sfx/tick.wav", "name": "Kuru vurgu", "meta": "tick/key · 0.06 sn · -20.2 LUFS" }
+  ]
+}

@@ -1,0 +1,1229 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shorts İzleme Paneli</title>
+  <style>
+    :root {
+      --bg: #141518;
+      --surface: #1c1e23;
+      --surface-hover: #23262d;
+      --surface-active: #27241c;
+      --border: #2b2e36;
+      --border-strong: #3a3e48;
+      --text: #f3efe6;
+      --muted: #a4a096;
+      --gold: #d8a842;
+      --gold-soft: rgba(216, 168, 66, 0.14);
+      --gold-border: rgba(216, 168, 66, 0.45);
+      --radius: 12px;
+      --radius-sm: 8px;
+      --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+      --font-serif: Georgia, "Times New Roman", serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    button, a {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button:focus-visible, a:focus-visible, video:focus-visible, select:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    .app {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 20px 24px 28px;
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: minmax(280px, 430px) minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+
+    /* Left: 9:16 Video Stage */
+    .stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      position: sticky;
+      top: 20px;
+    }
+
+    .player-frame {
+      width: 100%;
+      max-width: calc((100vh - 165px) * 9 / 16);
+      min-width: 260px;
+      aspect-ratio: 9 / 16;
+      background: #0b0c0f;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    video#player {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+      background: #0b0c0f;
+    }
+
+    .controls-bar {
+      width: 100%;
+      max-width: 430px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 10px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .ctrl-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      appearance: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      line-height: 1.2;
+      transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+    }
+
+    .btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+
+    .btn.primary {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #141518;
+    }
+
+    .btn.primary:hover {
+      background: #e2b554;
+      border-color: #e2b554;
+    }
+
+    .btn.is-on {
+      background: var(--gold-soft);
+      border-color: var(--gold-border);
+      color: var(--gold);
+    }
+
+    .speed-select {
+      appearance: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .speed-select:hover {
+      background: var(--surface-hover);
+    }
+
+    .shortcuts {
+      width: 100%;
+      max-width: 430px;
+      color: var(--muted);
+      font-size: 12px;
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    .shortcuts kbd {
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 1px 5px;
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    /* Right: Switcher & Inspector */
+    .panel {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      min-width: 0;
+    }
+
+    .header {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      line-height: 1.25;
+    }
+
+    .header p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .header a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    .header a:hover {
+      text-decoration: underline;
+    }
+
+    .switcher {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 12px;
+    }
+
+    .clip-btn {
+      appearance: none;
+      text-align: left;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      transition: background-color 140ms ease, border-color 140ms ease;
+    }
+
+    .clip-btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+
+    .clip-btn.active {
+      background: var(--surface-active);
+      border-color: var(--gold-border);
+    }
+
+    .clip-series {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .clip-btn.active .clip-series {
+      color: var(--gold);
+    }
+
+    .clip-title {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .clip-btn.active .clip-title {
+      color: var(--gold);
+    }
+
+    .clip-sub {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.4;
+      margin-top: 2px;
+    }
+
+    .meta-row {
+      display: grid;
+      grid-template-columns: auto minmax(150px, 1.5fr) auto auto;
+      gap: 12px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 18px;
+    }
+
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .meta-label {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .meta-value {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .inspector {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .tabs {
+      display: flex;
+      border-bottom: 1px solid var(--border);
+      padding: 0 12px;
+      gap: 4px;
+      overflow-x: auto;
+    }
+
+    .tab-btn {
+      appearance: none;
+      background: transparent;
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 13px 14px 11px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 140ms ease, border-color 140ms ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--text);
+    }
+
+    .tab-btn.active {
+      color: var(--gold);
+      border-bottom-color: var(--gold);
+    }
+
+    .tab-body {
+      padding: 14px 16px 18px;
+      max-height: calc(100vh - 340px);
+      min-height: 280px;
+      overflow-y: auto;
+    }
+
+    .tab-pane {
+      display: none;
+    }
+
+    .tab-pane.active {
+      display: block;
+    }
+
+    /* Transcript List */
+    .transcript-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .cue-line {
+      appearance: none;
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: var(--radius-sm);
+      padding: 9px 12px;
+      cursor: pointer;
+      display: grid;
+      grid-template-columns: 56px minmax(0, 1fr);
+      gap: 12px;
+      align-items: baseline;
+      transition: background-color 120ms ease, border-color 120ms ease;
+    }
+
+    .cue-line:hover {
+      background: var(--surface-hover);
+    }
+
+    .cue-line.active {
+      background: var(--gold-soft);
+      border-color: var(--gold-border);
+    }
+
+    .cue-time {
+      font-variant-numeric: tabular-nums;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .cue-line.active .cue-time {
+      color: var(--gold);
+    }
+
+    .cue-text {
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--text);
+    }
+
+    .cue-word.current {
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    /* Cards & SFX */
+    .section-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+      margin: 4px 0 10px;
+    }
+
+    .section-title.spaced {
+      margin-top: 22px;
+    }
+
+    .card-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .media-row {
+      appearance: none;
+      width: 100%;
+      text-align: left;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px;
+      cursor: pointer;
+      display: grid;
+      grid-template-columns: 96px minmax(0, 1fr) auto;
+      gap: 12px;
+      align-items: center;
+      transition: background-color 120ms ease, border-color 120ms ease;
+    }
+
+    .media-row:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+
+    .media-row.active {
+      border-color: var(--gold-border);
+      background: var(--surface-active);
+    }
+
+    .thumb-wrap {
+      width: 96px;
+      height: 54px;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #0d0e12;
+      border: 1px solid var(--border);
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 14%;
+      display: block;
+    }
+
+    .media-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .media-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .media-sub {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .media-time {
+      font-variant-numeric: tabular-nums;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold);
+      padding-right: 4px;
+    }
+
+    .sfx-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .sfx-btn {
+      appearance: none;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      text-align: left;
+      transition: background-color 120ms ease, border-color 120ms ease;
+    }
+
+    .sfx-btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+
+    .sfx-btn.playing {
+      border-color: var(--gold-border);
+      background: var(--gold-soft);
+    }
+
+    .sfx-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+      display: block;
+    }
+
+    .sfx-meta {
+      font-size: 12px;
+      color: var(--muted);
+      display: block;
+    }
+
+    .sfx-play {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold);
+      white-space: nowrap;
+    }
+
+    /* Credits */
+    .credits-box {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--text);
+    }
+
+    .credits-box h2, .credits-box h3 {
+      font-family: var(--font-serif);
+      color: var(--text);
+      margin: 18px 0 8px;
+      font-size: 16px;
+    }
+
+    .credits-box h2:first-child {
+      margin-top: 0;
+    }
+
+    .credits-box p {
+      margin: 6px 0;
+      color: var(--muted);
+    }
+
+    .credits-box ul {
+      margin: 6px 0 12px;
+      padding-left: 18px;
+      color: var(--text);
+    }
+
+    .credits-box li {
+      margin: 4px 0;
+    }
+
+    .credits-box a {
+      color: var(--gold);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .credits-box a:hover {
+      text-decoration: underline;
+    }
+
+    .credits-box code {
+      font-size: 12px;
+      background: var(--bg);
+      padding: 1px 5px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+    }
+
+    .empty-msg {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 8px 0;
+    }
+
+    .tab-body::-webkit-scrollbar {
+      width: 8px;
+    }
+    .tab-body::-webkit-scrollbar-thumb {
+      background: var(--border-strong);
+      border-radius: 4px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .app {
+        grid-template-columns: 1fr;
+        padding: 16px;
+        gap: 20px;
+      }
+      .stage {
+        position: static;
+      }
+      .player-frame {
+        max-width: min(100%, 380px);
+      }
+      .switcher {
+        grid-template-columns: 1fr;
+      }
+      .meta-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .sfx-list {
+        grid-template-columns: 1fr;
+      }
+      .tab-body {
+        max-height: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <section class="stage" aria-label="Video oynatıcı">
+      <div class="player-frame">
+        <video id="player" controls playsinline preload="metadata"></video>
+      </div>
+
+      <div class="controls-bar">
+        <div class="ctrl-group">
+          <button type="button" class="btn primary" id="btnPlay">Oynat</button>
+          <button type="button" class="btn" id="btnBack" aria-label="5 saniye geri">-5 sn</button>
+          <button type="button" class="btn" id="btnFwd" aria-label="5 saniye ileri">+5 sn</button>
+        </div>
+        <div class="ctrl-group">
+          <select id="speedSelect" class="speed-select" aria-label="Oynatma hızı">
+            <option value="0.75">0.75×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.25">1.25×</option>
+            <option value="1.5">1.5×</option>
+          </select>
+          <button type="button" class="btn" id="btnLoop" aria-pressed="false">Döngü</button>
+          <button type="button" class="btn" id="btnMute" aria-pressed="false">Ses</button>
+          <button type="button" class="btn" id="btnShare">Linki Kopyala</button>
+          <a class="btn" id="btnDownload" download>MP4 İndir</a>
+        </div>
+      </div>
+
+      <div class="shortcuts">
+        <kbd>Space</kbd> oynat/duraklat · <kbd>←</kbd> <kbd>→</kbd> ±5 sn · <kbd>1</kbd>–<kbd>9</kbd> video değiştir · <kbd>M</kbd> sessiz
+      </div>
+    </section>
+
+    <section class="panel" aria-label="Klip seçici ve inceleme araçları">
+      <header class="header">
+        <h1 id="pageTitle">Shorts İzleme Paneli</h1>
+        <p id="sourceLine">Yükleniyor…</p>
+      </header>
+
+      <div class="switcher" id="clipSwitcher" role="group" aria-label="Short seçimi"></div>
+
+      <div class="meta-row" id="metaRow" aria-label="Video bilgileri">
+        <div class="meta-item"><span class="meta-label">Süre</span><span class="meta-value" id="metaDuration">-</span></div>
+        <div class="meta-item"><span class="meta-label">Çözünürlük</span><span class="meta-value" id="metaRes">-</span></div>
+        <div class="meta-item"><span class="meta-label">Ses düzeyi</span><span class="meta-value" id="metaLufs">-</span></div>
+        <div class="meta-item"><span class="meta-label">Boyut</span><span class="meta-value" id="metaSize">-</span></div>
+      </div>
+
+      <div class="inspector">
+        <div class="tabs" role="tablist" aria-label="Ayrıntılar">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="subs">Altyazı</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="media">Görseller &amp; Sesler</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="credits">Kaynakça</button>
+        </div>
+
+        <div class="tab-body">
+          <div class="tab-pane active" id="tab-subs" role="tabpanel">
+            <div class="transcript-list" id="transcriptList"></div>
+          </div>
+
+          <div class="tab-pane" id="tab-media" role="tabpanel">
+            <div class="section-title">Görsel örnek kartları (tıklayınca o ana gider)</div>
+            <div class="card-grid" id="cardGrid"></div>
+
+            <div class="section-title spaced" id="sfxHeading">Ses efektleri (earshot)</div>
+            <div class="sfx-list" id="sfxList"></div>
+          </div>
+
+          <div class="tab-pane" id="tab-credits" role="tabpanel">
+            <div class="credits-box" id="creditsBox"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const player = document.getElementById("player");
+    const pageTitle = document.getElementById("pageTitle");
+    const sourceLine = document.getElementById("sourceLine");
+    const btnPlay = document.getElementById("btnPlay");
+    const btnBack = document.getElementById("btnBack");
+    const btnFwd = document.getElementById("btnFwd");
+    const btnLoop = document.getElementById("btnLoop");
+    const btnMute = document.getElementById("btnMute");
+    const btnShare = document.getElementById("btnShare");
+    const btnDownload = document.getElementById("btnDownload");
+    const speedSelect = document.getElementById("speedSelect");
+    const clipSwitcher = document.getElementById("clipSwitcher");
+    const metaDuration = document.getElementById("metaDuration");
+    const metaRes = document.getElementById("metaRes");
+    const metaLufs = document.getElementById("metaLufs");
+    const metaSize = document.getElementById("metaSize");
+    const transcriptList = document.getElementById("transcriptList");
+    const cardGrid = document.getElementById("cardGrid");
+    const sfxHeading = document.getElementById("sfxHeading");
+    const sfxList = document.getElementById("sfxList");
+    const creditsBox = document.getElementById("creditsBox");
+
+    let clips = [];
+    let sfxItems = [];
+    let activeClip = null;
+    let cues = [];
+    let activeSfxAudio = null;
+    let activeSfxBtn = null;
+    let lastCueIdx = -1;
+    let shareResetTimer = null;
+
+    function fmtTime(sec) {
+      const s = Math.max(0, Math.floor(sec));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${m}:${String(r).padStart(2, "0")}`;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderSwitcher() {
+      clipSwitcher.innerHTML = "";
+      clips.forEach((clip) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        const isActive = activeClip && clip.id === activeClip.id;
+        b.className = "clip-btn" + (isActive ? " active" : "");
+        b.dataset.clipId = clip.id;
+        b.setAttribute("aria-pressed", isActive ? "true" : "false");
+        const seriesHtml = clip.series ? `<span class="clip-series">${escapeHtml(clip.series)}</span>` : "";
+        b.innerHTML = `${seriesHtml}<span class="clip-title">${escapeHtml(clip.title)}</span><span class="clip-sub">${escapeHtml(clip.subtitle)} · ${escapeHtml(clip.duration)}</span>`;
+        b.addEventListener("click", () => selectClip(clip.id, { updateUrl: true }));
+        clipSwitcher.appendChild(b);
+      });
+    }
+
+    function updateSourceHeader(clip) {
+      if (!clip) {
+        sourceLine.textContent = "";
+        return;
+      }
+      if (clip.sourceUrl && clip.sourceTitle) {
+        sourceLine.innerHTML = `Kaynak: <a href="${escapeHtml(clip.sourceUrl)}" target="_blank" rel="noopener">${escapeHtml(clip.sourceTitle)}</a>`;
+      } else if (clip.sourceTitle) {
+        sourceLine.textContent = `Kaynak: ${clip.sourceTitle}`;
+      } else {
+        sourceLine.textContent = "";
+      }
+    }
+
+    function groupWordsToCues(words, clipStart, clipEnd) {
+      const shifted = words
+        .filter((w) => w.end > clipStart && w.start < clipEnd)
+        .map((w) => ({
+          word: w.word,
+          start: Math.max(0, w.start - clipStart),
+          end: Math.min(clipEnd - clipStart, w.end - clipStart)
+        }));
+
+      const result = [];
+      let cur = [];
+      for (const w of shifted) {
+        const gap = cur.length ? w.start - cur[cur.length - 1].end : 0;
+        const charLen = cur.reduce((sum, x) => sum + x.word.length + 1, 0);
+        const endsSent = cur.length && /[.!?…]$/.test(cur[cur.length - 1].word);
+        if (cur.length && (endsSent || gap > 0.55 || cur.length >= 7 || charLen + w.word.length > 46)) {
+          result.push({ start: cur[0].start, end: cur[cur.length - 1].end, words: cur });
+          cur = [];
+        }
+        cur.push(w);
+      }
+      if (cur.length) {
+        result.push({ start: cur[0].start, end: cur[cur.length - 1].end, words: cur });
+      }
+      return result;
+    }
+
+    async function loadTranscript(clip) {
+      if (!clip.wordsJson) {
+        cues = [];
+        transcriptList.innerHTML = '<p class="empty-msg">Bu video için altyazı metni eklenmedi.</p>';
+        return;
+      }
+      transcriptList.innerHTML = '<p class="empty-msg">Altyazı yükleniyor…</p>';
+      lastCueIdx = -1;
+      try {
+        const res = await fetch(clip.wordsJson, { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        if (!activeClip || clip.id !== activeClip.id) return;
+        cues = groupWordsToCues(data.words || [], data.clip_start || 0, data.clip_end || 999);
+        transcriptList.innerHTML = "";
+        cues.forEach((cue, idx) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "cue-line";
+          btn.dataset.idx = String(idx);
+          const wordsHtml = cue.words
+            .map((w, wi) => `<span class="cue-word" data-wi="${wi}">${escapeHtml(w.word)}</span>`)
+            .join(" ");
+          btn.innerHTML = `<span class="cue-time">${fmtTime(cue.start)}</span><span class="cue-text">${wordsHtml}</span>`;
+          btn.addEventListener("click", () => seekTo(cue.start));
+          transcriptList.appendChild(btn);
+        });
+        syncHighlights();
+      } catch (err) {
+        transcriptList.innerHTML = '<p class="empty-msg">Altyazı dosyası okunamadı.</p>';
+      }
+    }
+
+    function renderCards(clip) {
+      cardGrid.innerHTML = "";
+      const cards = clip.cards || [];
+      if (!cards.length) {
+        cardGrid.innerHTML = '<p class="empty-msg">Bu video için örnek kart eklenmedi.</p>';
+        return;
+      }
+      cards.forEach((card, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "media-row";
+        btn.dataset.cardIdx = String(idx);
+        btn.innerHTML = `
+          <div class="thumb-wrap"><img src="${escapeHtml(card.img)}" alt="${escapeHtml(card.title)}" loading="lazy" /></div>
+          <div class="media-info">
+            <span class="media-title">${escapeHtml(card.title)}</span>
+            <span class="media-sub">${escapeHtml(card.sub || "")}</span>
+          </div>
+          <span class="media-time">${fmtTime(card.start)}</span>
+        `;
+        btn.addEventListener("click", () => seekTo(card.start + 0.08));
+        cardGrid.appendChild(btn);
+      });
+    }
+
+    function renderSfx() {
+      sfxList.innerHTML = "";
+      if (!sfxItems.length) {
+        sfxHeading.style.display = "none";
+        return;
+      }
+      sfxHeading.style.display = "block";
+      sfxItems.forEach((s) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "sfx-btn";
+        btn.innerHTML = `
+          <span>
+            <span class="sfx-name">${escapeHtml(s.name)}</span>
+            <span class="sfx-meta">${escapeHtml(s.meta)}</span>
+          </span>
+          <span class="sfx-play">Dinle</span>
+        `;
+        btn.addEventListener("click", () => {
+          if (activeSfxAudio) {
+            activeSfxAudio.pause();
+            activeSfxAudio = null;
+          }
+          if (activeSfxBtn) {
+            activeSfxBtn.classList.remove("playing");
+            activeSfxBtn.querySelector(".sfx-play").textContent = "Dinle";
+          }
+          const audio = new Audio(s.file);
+          activeSfxAudio = audio;
+          activeSfxBtn = btn;
+          btn.classList.add("playing");
+          btn.querySelector(".sfx-play").textContent = "Çalıyor";
+          audio.addEventListener("ended", () => {
+            btn.classList.remove("playing");
+            btn.querySelector(".sfx-play").textContent = "Dinle";
+            if (activeSfxBtn === btn) activeSfxBtn = null;
+          });
+          audio.play().catch(() => {
+            btn.classList.remove("playing");
+            btn.querySelector(".sfx-play").textContent = "Dinle";
+          });
+        });
+        sfxList.appendChild(btn);
+      });
+    }
+
+    function renderMarkdownSimple(md) {
+      const lines = md.replace(/\r\n/g, "\n").split("\n");
+      let html = "";
+      let inList = false;
+      for (const raw of lines) {
+        const line = raw.trim();
+        if (!line || line === "---") {
+          if (inList) { html += "</ul>"; inList = false; }
+          continue;
+        }
+        if (line.startsWith("### ")) {
+          if (inList) { html += "</ul>"; inList = false; }
+          html += `<h3>${inlineMd(line.slice(4))}</h3>`;
+        } else if (line.startsWith("## ")) {
+          if (inList) { html += "</ul>"; inList = false; }
+          html += `<h2>${inlineMd(line.slice(3))}</h2>`;
+        } else if (line.startsWith("# ")) {
+          continue;
+        } else if (line.startsWith("> ")) {
+          if (inList) { html += "</ul>"; inList = false; }
+          html += `<p>${inlineMd(line.slice(2))}</p>`;
+        } else if (line.startsWith("- ")) {
+          if (!inList) { html += "<ul>"; inList = true; }
+          html += `<li>${inlineMd(line.slice(2))}</li>`;
+        } else {
+          if (inList) { html += "</ul>"; inList = false; }
+          html += `<p>${inlineMd(line)}</p>`;
+        }
+      }
+      if (inList) html += "</ul>";
+      return html;
+    }
+
+    function inlineMd(s) {
+      let out = escapeHtml(s);
+      out = out.replace(/`([^`]+)`/g, "<code>$1</code>");
+      out = out.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+      out = out.replace(/\*([^*]+)\*/g, "<em>$1</em>");
+      out = out.replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+      return out;
+    }
+
+    async function loadCredits() {
+      try {
+        const res = await fetch("./CREDITS.md", { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const md = await res.text();
+        creditsBox.innerHTML = renderMarkdownSimple(md);
+      } catch (err) {
+        creditsBox.innerHTML = '<p>Kaynakça dosyası yüklenemedi.</p>';
+      }
+    }
+
+    function seekTo(sec) {
+      const target = Math.max(0, Math.min(player.duration || sec, sec));
+      player.currentTime = target;
+      syncHighlights();
+      if (player.paused) {
+        player.play().catch(() => {});
+      }
+    }
+
+    function syncHighlights() {
+      if (!activeClip) return;
+      const t = player.currentTime || 0;
+
+      let matchIdx = -1;
+      for (let i = 0; i < cues.length; i++) {
+        if (t >= cues[i].start - 0.08 && t <= cues[i].end + 0.25) {
+          matchIdx = i;
+          break;
+        }
+      }
+
+      const cueEls = transcriptList.querySelectorAll(".cue-line");
+      cueEls.forEach((el, idx) => {
+        const isActive = idx === matchIdx;
+        el.classList.toggle("active", isActive);
+        const wordEls = el.querySelectorAll(".cue-word");
+        if (isActive && cues[idx]) {
+          wordEls.forEach((we, wi) => {
+            const w = cues[idx].words[wi];
+            we.classList.toggle("current", Boolean(w && t >= w.start && t <= w.end + 0.08));
+          });
+        } else {
+          wordEls.forEach((we) => we.classList.remove("current"));
+        }
+      });
+
+      if (matchIdx !== -1 && matchIdx !== lastCueIdx) {
+        lastCueIdx = matchIdx;
+        const el = cueEls[matchIdx];
+        if (el && el.closest(".tab-pane.active")) {
+          el.scrollIntoView({ block: "nearest", behavior: "smooth" });
+        }
+      }
+
+      const cards = activeClip.cards || [];
+      const cardEls = cardGrid.querySelectorAll(".media-row");
+      cardEls.forEach((el, idx) => {
+        const card = cards[idx];
+        el.classList.toggle("active", Boolean(card && t >= card.start && t <= card.end));
+      });
+    }
+
+    function selectClip(clipId, opts = {}) {
+      const clip = clips.find((c) => c.id === clipId) || clips[0];
+      if (!clip) return;
+      activeClip = clip;
+      player.pause();
+      player.src = clip.src;
+      player.playbackRate = Number(speedSelect.value);
+      player.load();
+      btnDownload.href = clip.src;
+      btnDownload.setAttribute("download", clip.filename || "short.mp4");
+      metaDuration.textContent = clip.duration || "-";
+      metaRes.textContent = clip.resolution || "1080×1920 · 30 fps";
+      metaLufs.textContent = clip.lufs || "-";
+      metaSize.textContent = clip.size || "-";
+      updateSourceHeader(clip);
+      renderSwitcher();
+      renderCards(clip);
+      loadTranscript(clip);
+      updatePlayLabel();
+
+      if (opts.updateUrl && window.history && window.history.replaceState) {
+        const url = new URL(window.location.href);
+        url.searchParams.set("clip", clip.id);
+        window.history.replaceState({}, "", url.toString());
+      }
+      if (opts.autoplay) {
+        player.play().catch(() => {});
+      }
+    }
+
+    function updatePlayLabel() {
+      btnPlay.textContent = player.paused ? "Oynat" : "Duraklat";
+    }
+
+    function updateMuteLabel() {
+      const muted = player.muted || player.volume === 0;
+      btnMute.textContent = muted ? "Sessiz" : "Ses";
+      btnMute.classList.toggle("is-on", muted);
+      btnMute.setAttribute("aria-pressed", muted ? "true" : "false");
+    }
+
+    function copyShareLink() {
+      if (!activeClip) return;
+      const url = new URL(window.location.href);
+      url.searchParams.set("clip", activeClip.id);
+      const text = url.toString();
+
+      const done = () => {
+        btnShare.textContent = "Kopyalandı";
+        btnShare.classList.add("is-on");
+        if (shareResetTimer) clearTimeout(shareResetTimer);
+        shareResetTimer = setTimeout(() => {
+          btnShare.textContent = "Linki Kopyala";
+          btnShare.classList.remove("is-on");
+        }, 1800);
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+      } else {
+        fallbackCopy(text, done);
+      }
+    }
+
+    function fallbackCopy(text, cb) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); } catch (_) {}
+      document.body.removeChild(ta);
+      cb();
+    }
+
+    // Controls
+    btnPlay.addEventListener("click", () => {
+      if (player.paused) player.play().catch(() => {});
+      else player.pause();
+    });
+    btnBack.addEventListener("click", () => {
+      player.currentTime = Math.max(0, (player.currentTime || 0) - 5);
+    });
+    btnFwd.addEventListener("click", () => {
+      player.currentTime = Math.min(player.duration || 999, (player.currentTime || 0) + 5);
+    });
+    speedSelect.addEventListener("change", () => {
+      player.playbackRate = Number(speedSelect.value);
+    });
+    btnLoop.addEventListener("click", () => {
+      player.loop = !player.loop;
+      btnLoop.classList.toggle("is-on", player.loop);
+      btnLoop.setAttribute("aria-pressed", player.loop ? "true" : "false");
+    });
+    btnMute.addEventListener("click", () => {
+      player.muted = !player.muted;
+      updateMuteLabel();
+    });
+    btnShare.addEventListener("click", copyShareLink);
+
+    player.addEventListener("play", updatePlayLabel);
+    player.addEventListener("pause", updatePlayLabel);
+    player.addEventListener("ended", updatePlayLabel);
+    player.addEventListener("volumechange", updateMuteLabel);
+    player.addEventListener("timeupdate", syncHighlights);
+    player.addEventListener("seeked", syncHighlights);
+
+    // Tabs
+    document.querySelectorAll(".tab-btn").forEach((tabBtn) => {
+      tabBtn.addEventListener("click", () => {
+        const target = tabBtn.dataset.tab;
+        document.querySelectorAll(".tab-btn").forEach((b) => {
+          const active = b === tabBtn;
+          b.classList.toggle("active", active);
+          b.setAttribute("aria-selected", active ? "true" : "false");
+        });
+        document.querySelectorAll(".tab-pane").forEach((pane) => {
+          pane.classList.toggle("active", pane.id === `tab-${target}`);
+        });
+      });
+    });
+
+    // Keyboard shortcuts
+    document.addEventListener("keydown", (e) => {
+      const tag = (e.target && e.target.tagName) || "";
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+      if (e.code === "Space") {
+        e.preventDefault();
+        if (player.paused) player.play().catch(() => {});
+        else player.pause();
+      } else if (e.code === "ArrowLeft") {
+        e.preventDefault();
+        player.currentTime = Math.max(0, (player.currentTime || 0) - 5);
+      } else if (e.code === "ArrowRight") {
+        e.preventDefault();
+        player.currentTime = Math.min(player.duration || 999, (player.currentTime || 0) + 5);
+      } else if (e.key >= "1" && e.key <= "9") {
+        const idx = Number(e.key) - 1;
+        if (clips[idx]) selectClip(clips[idx].id, { updateUrl: true });
+      } else if (e.key === "m" || e.key === "M") {
+        player.muted = !player.muted;
+        updateMuteLabel();
+      }
+    });
+
+    async function init() {
+      try {
+        const res = await fetch("./data/clips.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const manifest = await res.json();
+        if (manifest.title) {
+          pageTitle.textContent = manifest.title;
+          document.title = manifest.title;
+        }
+        clips = manifest.clips || [];
+        sfxItems = manifest.sfx || [];
+        renderSfx();
+        loadCredits();
+        const requested = new URLSearchParams(window.location.search).get("clip");
+        const initialId = requested && clips.some((c) => c.id === requested)
+          ? requested
+          : (clips[0] ? clips[0].id : null);
+        if (initialId) {
+          selectClip(initialId);
+        } else {
+          sourceLine.textContent = "Henüz video eklenmedi.";
+        }
+      } catch (err) {
+        sourceLine.textContent = "Video listesi yüklenemedi (./data/clips.json).";
+      }
+      updateMuteLabel();
+    }
+
+    init();
+  </script>
+</body>
+</html>
