@@ -62,13 +62,13 @@
       "duration": "0:47",
       "resolution": "1080×1920 · 30 fps",
       "lufs": "-13.5 LUFS",
-      "size": "17.6 MB",
+      "size": "17.1 MB",
       "cards": [
         { "title": "Başlık Kartı", "sub": "HBO Yanıltmadı: Kitabı da Aşmış", "img": "./assets/s3_hook.png", "start": 0.15, "end": 3.65 },
-        { "title": "HBO Uyarlaması", "sub": "Dumbledore’un Ofisi seti, WB Studio Tour", "img": "./assets/dumbledore_office.jpg", "start": 3.60, "end": 8.20 },
-        { "title": "Kitaplara Sadakat", "sub": "Duke Humfrey’s Library, Oxford", "img": "./assets/duke_humfrey_library.jpg", "start": 10.20, "end": 15.00 },
-        { "title": "Büyü Dünyası Detayları", "sub": "Diagon Yolu vitrin tasarımı", "img": "./assets/scribbulus_diagon.jpg", "start": 26.00, "end": 30.20 },
-        { "title": "Genişletilen Sahneler", "sub": "Christ Church College, Oxford", "img": "./assets/christ_church_hall.jpg", "start": 30.80, "end": 35.40 }
+        { "title": "HBO Dizisinden Hogwarts", "sub": "1. sezon · Karlı kale atmosferi", "img": "./assets/s3_scene_01.jpg", "start": 3.60, "end": 8.20 },
+        { "title": "2001 Filmi: Büyük Salon", "sub": "İlk sinema uyarlamasıyla kıyas", "img": "./assets/s3_scene_02.jpg", "start": 10.20, "end": 15.00 },
+        { "title": "Peron 9¾ Sahnesi", "sub": "HBO dizisi · Genişletilen dünya", "img": "./assets/s3_scene_03.jpg", "start": 26.00, "end": 30.20 },
+        { "title": "Yeni Üçlü: Harry, Hermione, Ron", "sub": "HBO 1. sezon · Karakter kimyası", "img": "./assets/s3_scene_04.jpg", "start": 30.80, "end": 35.40 }
       ]
     },
     {
@@ -85,13 +85,13 @@
       "duration": "0:51",
       "resolution": "1080×1920 · 30 fps",
       "lufs": "-13.4 LUFS",
-      "size": "21.8 MB",
+      "size": "21.1 MB",
       "cards": [
         { "title": "Başlık Kartı", "sub": "Dudley’nin Çetesi ve Çatı Sahnesi", "img": "./assets/s4_hook.png", "start": 0.15, "end": 3.65 },
-        { "title": "Kitaptan Gelen Detay", "sub": "Godric’s Hollow seti, WB Studio Tour", "img": "./assets/godrics_hollow.jpg", "start": 4.00, "end": 9.20 },
-        { "title": "Ekstra Kovalamaca", "sub": "Lacock Abbey koridorları, İngiltere", "img": "./assets/lacock_cloisters.jpg", "start": 20.10, "end": 24.80 },
-        { "title": "Çatıya Işınlanma", "sub": "Alnwick Castle, İngiltere", "img": "./assets/alnwick_castle.jpg", "start": 25.10, "end": 30.20 },
-        { "title": "Büyünün İlk İzleri", "sub": "Harry’nin kendiliğinden büyü anları", "img": "./assets/dumbledore_office.jpg", "start": 43.00, "end": 48.20 }
+        { "title": "Harry ve Dudley", "sub": "HBO dizisi · 1. bölüm sahnesi", "img": "./assets/s4_scene_01.jpg", "start": 4.00, "end": 9.20 },
+        { "title": "Dudley ve Çetesinden Kaçış", "sub": "Kitaptan ekrana taşınan detay", "img": "./assets/s4_scene_02.jpg", "start": 20.10, "end": 24.80 },
+        { "title": "4 Privet Drive Mektubu", "sub": "Merdiven altındaki dolaba gelen zarf", "img": "./assets/s4_scene_03.jpg", "start": 25.10, "end": 30.20 },
+        { "title": "Petunya’nın Saç Kesme Sahnesi", "sub": "HBO dizisi · İlk büyü işaretleri", "img": "./assets/s4_scene_04.jpg", "start": 43.00, "end": 48.20 }
       ]
     },
     {
@@ -108,13 +108,13 @@
       "duration": "0:47",
       "resolution": "1080×1920 · 30 fps",
       "lufs": "-13.1 LUFS",
-      "size": "20.3 MB",
+      "size": "19.7 MB",
       "cards": [
         { "title": "Başlık Kartı", "sub": "Harry Potter Efsanesi ve Rings of Power", "img": "./assets/s5_hook.png", "start": 0.15, "end": 3.65 },
-        { "title": "Hogwarts Ekspresi", "sub": "Glenfinnan Viyadüğü, İskoçya", "img": "./assets/glenfinnan_viaduct.jpg", "start": 3.60, "end": 8.60 },
-        { "title": "Yaşayan Efsane", "sub": "5972 Hogwarts Castle lokomotifi", "img": "./assets/hogwarts_express.jpg", "start": 10.60, "end": 15.60 },
-        { "title": "Voldemort’u Yenen Çocuk", "sub": "Warner Bros. Studio Tour London", "img": "./assets/hogwarts_model.jpg", "start": 19.40, "end": 24.60 },
-        { "title": "Rings of Power Kıyası", "sub": "İki büyük fantastik dizi uyarlaması", "img": "./assets/one_ring.png", "start": 39.40, "end": 44.80 }
+        { "title": "Hogwarts Ekspresi Sahnesi", "sub": "HBO 1. sezon · Harry ve Ron trende", "img": "./assets/s5_scene_01.jpg", "start": 3.60, "end": 8.60 },
+        { "title": "2001 Filmi: Yara İzi", "sub": "İlk tanışma ve efsanenin doğuşu", "img": "./assets/s5_scene_02.jpg", "start": 10.60, "end": 15.60 },
+        { "title": "Voldemort · Godric’s Hollow", "sub": "HBO dizisi · 1. bölüm açılış sahnesi", "img": "./assets/s5_scene_03.jpg", "start": 19.40, "end": 24.60 },
+        { "title": "The Rings of Power", "sub": "Prime Video · Fantastik dizi kıyası", "img": "./assets/s5_scene_04.jpg", "start": 39.40, "end": 44.80 }
       ]
     }
   ],
